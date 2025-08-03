@@ -1,0 +1,2 @@
+# Titus_2401003226_Wifi_Network_Discovery_system
+Discovering available Wifi connected devices 
